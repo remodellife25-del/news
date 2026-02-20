@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>নিউজ অ্যাপ</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; }
+        header { background: #333; color: white; padding: 1rem; text-align: center; }
+        .news-container { padding: 2rem; max-width: 1000px; margin: auto; }
+        .news-item { background: white; margin-bottom: 1rem; padding: 1rem; border-left: 5px solid #333; }
+        .news-item h2 { color: #333; }
+        .news-item p { color: #777; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>আমাদের নিউজ অ্যাপ</h1>
+    </header>
+    <div class="news-container" id="newsContainer">
+        <!-- নিউজ আইটেম ডায়নামিকভাবে এখানে আসবে -->
+    </div>
+    <script>
+        // উদাহরণ স্বরূপ কিছু নিউজ
+        const news = [
+            { title: "প্রথম খবর", content: "এটি প্রথম খবরের বিস্তারিত বিবরণ।" },
+            { title: "দ্বিতীয় খবর", content: "এটি দ্বিতীয় খবরের বিস্তারিত বিবরণ।" }
+        ];
+
+        // নিউজ লোড করা
+        const container = document.getElementById('newsContainer');
+        news.forEach(item => {
+            const div = document.createElement('div');
+            div.className = 'news-item';
+            div.innerHTML = `<h2>${item.title}</h2><p>${item.content}</p>`;
+            container.appendChild(div);
+        });
+    </script>
+</body>
+</html>
